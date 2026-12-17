@@ -1,7 +1,7 @@
 pipeline {
     agent any
     environment {
-        DOCKER_IMAGE = 'suryaprakashk/surya-website'
+        DOCKER_IMAGE = 'suryansin/surya-website'
     }
     stages {
         stage('Checkout') {
