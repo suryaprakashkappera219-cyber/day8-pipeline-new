@@ -25,7 +25,7 @@ pipeline {
         stage('Push to DockerHub') {
             steps {
                 echo 'DockerHub ki Push chesthunna...'
-                withCredentials([usernamePassword(credentialsId: 'dockerhub-creds', usernameVariable: 'DOCKER_USER', passwordVariable: 'DOCKER_PASS')]) {
+                withCredentials([usernamePassword(credentialsId: 'dockerhub-creds', usernameVariable: 'suryansin', passwordVariable: 'Devops@143221')]) {
                     sh 'echo $DOCKER_PASS | docker login -u $DOCKER_USER --password-stdin'
                     sh 'docker push $DOCKER_IMAGE:latest'
                 }
